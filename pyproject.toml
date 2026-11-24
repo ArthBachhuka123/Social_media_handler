@@ -1,0 +1,18 @@
+[project]
+name = "social-media-handler"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ddgs>=9.16.1",
+    "dotenv>=0.9.9",
+    "grandalf>=0.8",
+    "httpx>=0.28.1",
+    "huggingface-hub>=2.4.0",
+    "langchain>=1.5.2",
+    "langchain-groq>=1.2.1",
+    "langgraph>=1.2.24",
+    "pillow>=13.0.0",
+    "uuid>=1.30",
+]
