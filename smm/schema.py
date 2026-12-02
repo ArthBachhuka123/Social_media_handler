@@ -38,7 +38,7 @@ class Review(BaseModel):
     )
 
 class TaskSpec(BaseModel): 
-    """The planner's structured unterpretation of the user's request"""
+    """The planner's structured interpretation of the user's request"""
 
     topic: str = Field(description="The specific subject of the post")
 
