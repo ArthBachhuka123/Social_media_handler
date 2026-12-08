@@ -1,0 +1,52 @@
+# Project Contributions
+
+## Contributors
+
+- Mayank Agarwal
+- Arth Bachhuka
+
+## Collaborative Development
+
+This project is being developed collaboratively, with both contributors actively participating in architectural discussions, implementation, experimentation, debugging and integration.
+
+Although we have certain primary areas of responsibility, there is no strict division of ownership between individual components. Both contributors have worked across multiple parts of the system.
+
+## Mayank Agarwal
+
+Primary areas of contribution include:
+
+- Development and implementation of LangGraph workflow nodes.
+- Shared state design and state management.
+- Agent orchestration and interaction between workflow components.
+- Debugging and refining node execution and state transitions.
+- Collaborative architectural decisions, integration and experimentation.
+
+## Arth Bachhuka
+
+Primary areas of contribution include:
+
+- LLM tool calling and external tool integration.
+- Development and integration of tool-related components.
+- Repository management and version control.
+- Collaborative implementation, debugging and architectural decisions.
+
+## Shared Contributions
+
+Both contributors actively participate in:
+
+- System architecture and workflow design.
+- Implementation and refinement of agentic components.
+- Integration of individual workflow stages.
+- Debugging and resolving technical issues.
+- Experimentation with LangChain and LangGraph.
+- Continuous improvement of the system.
+
+## Version Control
+
+Much of the development takes place locally, with Arth primarily handling code integration and GitHub commits.
+
+Consequently, the GitHub commit history does not fully represent the distribution of individual development contributions.
+
+## Project Status
+
+This project is an ongoing collaborative experimental prototype. Both contributors continue to develop the system, explore new architectural approaches and improve its functionality.
